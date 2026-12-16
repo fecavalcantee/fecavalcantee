@@ -133,7 +133,13 @@ content strategy, creativity and audience engagement.
 
 ### Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fecavalcantee&bg_color=000000&color=FFFFFF&line=FFFFFF&point=A3A3A3&area=true&area_color=333333&hide_border=true" alt="Contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fecavalcantee/fecavalcantee/contribution-snake/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fecavalcantee/fecavalcantee/contribution-snake/snake-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/fecavalcantee/fecavalcantee/contribution-snake/snake-dark.svg" alt="Animated monochrome contribution snake" />
+</picture>
+
+*Every contribution is a step forward.*
 
 ---
 
