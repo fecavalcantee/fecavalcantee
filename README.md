@@ -1,248 +1,161 @@
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+# FELIPE CAVALCANTE
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=220&section=header&text=Felipe%20Cavalcante&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Developer%20%26%20Digital%20Creator&descSize=18&descAlignY=60"/>
+**D E V E L O P E R &nbsp; / &nbsp; D I G I T A L &nbsp; C R E A T O R**
 
-<!-- TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=A3A3A3&center=true&vCenter=true&repeat=true&width=500&height=50&lines=Hello%2C+world.;Building+digital+experiences.;Exploring+artificial+intelligence.;8.5M%2B+YouTube+views.;Always+learning.+Always+building." alt="Animated introduction"/>
 
-<a href="https://github.com/fecavalcantee">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&repeat=true&width=500&height=60&lines=Hello%2C+world!;Brazilian+Developer;Artificial+Intelligence+Enthusiast;Digital+Creator+%7C+8.5M%2B+Views;Always+learning.+Always+building." alt="Typing animation"/>
-</a>
+![Brazil](https://img.shields.io/badge/BRAZIL-000000?style=for-the-badge)
+![Developer](https://img.shields.io/badge/DEVELOPER-000000?style=for-the-badge)
+![English](https://img.shields.io/badge/ADVANCED_ENGLISH-000000?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI_ENTHUSIAST-000000?style=for-the-badge)
 
-<br>
-
-![Brazil](https://img.shields.io/badge/Brazil-161B22?style=for-the-badge&logoColor=white)
-![Developer](https://img.shields.io/badge/Developer-161B22?style=for-the-badge&logo=github&logoColor=white)
-![English](https://img.shields.io/badge/Advanced_English-161B22?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI_Enthusiast-161B22?style=for-the-badge)
-
-<br>
-
-*Turning curiosity into knowledge, and ideas into reality.*
-
-<br>
+*Turning ideas into reality through technology.*
 
 ---
 
-<br>
+## 01 / ABOUT ME
 
-<!-- ABOUT ME -->
+*The person behind the screen.*
 
-<h2>01. &nbsp; About Me</h2>
+Hey, I'm **Felipe Cavalcante**, a Brazilian developer and digital creator<br>
+passionate about technology, design and artificial intelligence.
 
-<p><i>A little about the person behind the screen.</i></p>
-
-<br>
-
-Hey! I'm **Felipe Cavalcante**, a Brazilian developer and digital creator<br>
-passionate about technology, artificial intelligence and innovation.
-
-I enjoy transforming ideas into digital experiences,<br>
-exploring new technologies and improving my programming skills.
+I enjoy building digital projects, exploring new technologies<br>
+and continuously improving my programming skills.
 
 <br>
 
-| **Information** | **Details** |
+| **PROFILE** | **DETAILS** |
 | :---: | :---: |
 | Nationality | Brazilian 🇧🇷 |
-| Location | São Paulo, Brazil |
+| Based in | São Paulo, Brazil |
 | Focus | Development & Artificial Intelligence |
 | Programming | Foundational knowledge |
-| Languages | Portuguese & Advanced English |
+| Portuguese | Native |
+| English | Advanced / Nearly fluent |
 | Content Creation | 8.5M+ YouTube views |
-| Mindset | Always learning and evolving |
-
-<br>
 
 ---
 
-<br>
+## 02 / MY WORKSPACE
 
-<!-- WORKSPACE -->
+*The tools behind my creations.*
 
-<h2>02. &nbsp; My Workspace</h2>
+### Development
 
-<p><i>The tools behind my ideas.</i></p>
+![VS Code](https://img.shields.io/badge/VS_CODE-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white)
 
-<br>
+### Artificial Intelligence
 
-<h3>Development</h3>
+![Claude](https://img.shields.io/badge/CLAUDE-000000?style=for-the-badge&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/CHATGPT-000000?style=for-the-badge&logo=openai&logoColor=white)
+![Lovable](https://img.shields.io/badge/LOVABLE-000000?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=vscode,github,git&theme=dark" />
+### Currently Learning
 
-<br><br>
+![HTML](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white)
 
-<h3>Artificial Intelligence</h3>
+### Operating System
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-161B22?style=for-the-badge&logo=openai&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-7955D9?style=for-the-badge)
-
-<br>
-
-<h3>Currently Learning</h3>
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-<br><br>
-
-<h3>Operating System</h3>
-
-<img src="https://skillicons.dev/icons?i=windows&theme=dark" />
-
-<br><br>
+![Windows](https://img.shields.io/badge/WINDOWS-000000?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
-<br>
+## 03 / PROJECTS & INTERESTS
 
-<!-- PROJECTS -->
+*From imagination to execution.*
 
-<h2>03. &nbsp; Projects & Interests</h2>
-
-<p><i>From imagination to execution.</i></p>
-
-<br>
-
-| **Area** | **Focus** |
+| **AREA** | **FOCUS** |
 | :---: | :---: |
-| 🌐 Web Development | Modern digital experiences |
-| 🧩 Chrome Extensions | Useful browser tools |
-| 🤖 Artificial Intelligence | AI-powered solutions |
-| ⚡ Automation | Intelligent workflows |
-| 🎨 Digital Products | Technology meets creativity |
-| 💻 Software Development | Learning through real projects |
+| Web Development | Modern digital experiences |
+| Chrome Extensions | Browser tools and solutions |
+| Artificial Intelligence | AI-powered applications |
+| Automation | Intelligent digital workflows |
+| Digital Products | Technology and creativity |
+| UI / UX Design | Clean and intuitive experiences |
 
 <br>
 
-<h3>My Philosophy</h3>
+**LEARN. CREATE. IMPROVE. REPEAT.**
 
-**Learn. Create. Improve. Repeat.**
+*Every project is an opportunity to evolve.*
 
-*Every project is an opportunity to become better.*
-
-<br>
-
-[![Explore Projects](https://img.shields.io/badge/Explore_My_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fecavalcantee?tab=repositories)
-
-<br><br>
+[![Repositories](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/fecavalcantee?tab=repositories)
 
 ---
 
-<br>
+## 04 / BEYOND THE CODE
 
-<!-- YOUTUBE -->
+*Creativity goes beyond programming.*
 
-<h2>04. &nbsp; Beyond the Code</h2>
+### CANTE PAULO RANKS
 
-<p><i>Creativity goes beyond programming.</i></p>
+![YouTube](https://img.shields.io/badge/YOUTUBE_CREATOR-000000?style=for-the-badge&logo=youtube&logoColor=white)
 
-<br>
-
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-
-<h2>Cante Paulo Ranks</h2>
-
-*Creating digital content and reaching millions of people.*
+I'm also a digital content creator with experience in<br>
+content strategy, creativity and audience engagement.
 
 <br>
 
-<img src="https://img.shields.io/badge/TOTAL_VIEWS-8.5_MILLION+-161B22?style=for-the-badge&labelColor=FF0000"/>
+# 8.5M+
 
-<img src="https://img.shields.io/badge/SUBSCRIBERS-3.2K+-161B22?style=for-the-badge&labelColor=FF0000"/>
+**TOTAL YOUTUBE VIEWS**
 
-<br><br>
+# 3.2K+
 
-Through content creation, I've developed skills in creativity,<br>
-digital communication, audience engagement and content strategy.
+**SUBSCRIBERS**
 
 <br>
 
-[![YouTube Channel](https://img.shields.io/badge/Visit_My_Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CantePauloRanks)
-
-<br><br>
+[![YouTube](https://img.shields.io/badge/VISIT_MY_CHANNEL-FFFFFF?style=for-the-badge&logo=youtube&logoColor=black)](https://www.youtube.com/@CantePauloRanks)
 
 ---
 
-<br>
+## 05 / GITHUB ANALYTICS
 
-<!-- GITHUB STATS -->
-
-<h2>05. &nbsp; GitHub Analytics</h2>
-
-<p><i>Progress, consistency and continuous learning.</i></p>
+*Progress, consistency and evolution.*
 
 <br>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=fecavalcantee&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&icon_color=58A6FF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=fecavalcantee&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=A3A3A3&icon_color=FFFFFF" alt="GitHub statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fecavalcantee&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E"/>
-
-<br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=fecavalcantee&theme=github-dark-blue&hide_border=true&background=0D1117"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fecavalcantee&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=A3A3A3" alt="Most used languages"/>
 
 <br><br>
 
-<h3>Contribution Activity</h3>
+<img width="75%" src="https://streak-stats.demolab.com?user=fecavalcantee&hide_border=true&background=000000&stroke=333333&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A3A3A3&sideLabels=A3A3A3&dates=808080" alt="GitHub streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fecavalcantee&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true"/>
+### Contribution Activity
 
-<br><br>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fecavalcantee&bg_color=000000&color=FFFFFF&line=FFFFFF&point=A3A3A3&area=true&area_color=333333&hide_border=true" alt="Contribution graph"/>
 
 ---
 
-<br>
+## 06 / LET'S CONNECT
 
-<!-- CONNECT -->
+*Open to new ideas and opportunities.*
 
-<h2>06. &nbsp; Let's Connect</h2>
-
-<p><i>Open to new ideas, connections and opportunities.</i></p>
-
-<br>
-
-<a href="https://github.com/fecavalcantee">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark"/>
-</a>
-
-<br><br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-fecavalcantee-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fecavalcantee)
-
-[![YouTube](https://img.shields.io/badge/YouTube-Cante_Paulo_Ranks-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CantePauloRanks)
-
-<br><br>
+[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fecavalcantee)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-000000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CantePauloRanks)
 
 ---
 
-<br>
-
-<!-- PROFILE VISITORS -->
-
-<h3>Profile Visitors</h3>
-
-<img src="https://komarev.com/ghpvc/?username=fecavalcantee&label=PROFILE+VIEWS&color=161B22&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=fecavalcantee&label=PROFILE+VIEWS&color=000000&style=for-the-badge" alt="Profile views"/>
 
 <br><br>
 
-<!-- ANIMATED QUOTE -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1500&color=A3A3A3&center=true&vCenter=true&repeat=true&width=450&lines=Stay+curious.;Keep+building.;Never+stop+learning." alt="Animated quote"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&repeat=true&width=450&lines=Stay+curious.;Keep+building.;Never+stop+learning." />
+**FELIPE CAVALCANTE**
 
-<br>
+*Designed with simplicity. Built with curiosity.*
 
-*Made with passion, curiosity and technology.*
-
-**São Paulo, Brazil 🇧🇷**
-
-<br>
-
-<sub>© 2026 Felipe Cavalcante</sub>
-
-<!-- FOOTER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=120&section=footer"/>
+<sub>EST. BRAZIL / 2026</sub>
 
 </div>
